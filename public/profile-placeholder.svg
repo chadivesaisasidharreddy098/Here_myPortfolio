@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" fill="none">
+  <rect width="420" height="520" fill="#EEEBE3" />
+  <rect x="22" y="22" width="376" height="476" stroke="#C5C0B5" stroke-width="1" stroke-dasharray="4 6" />
+  <line x1="210" y1="22" x2="210" y2="54" stroke="#C2412D" stroke-width="1" />
+  <line x1="210" y1="466" x2="210" y2="498" stroke="#C2412D" stroke-width="1" />
+  <circle cx="210" cy="204" r="56" stroke="#55524C" stroke-width="1.25" />
+  <path d="M112 362c0-54 44-94 98-94s98 40 98 94" stroke="#55524C" stroke-width="1.25" />
+  <text x="210" y="422" text-anchor="middle" fill="#55524C" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="11" letter-spacing="0.24em">PORTRAIT ARCHIVE</text>
+  <text x="210" y="444" text-anchor="middle" fill="#858077" font-family="JetBrains Mono, monospace" font-size="10">Replace public/profile-placeholder.svg</text>
+</svg>
+
